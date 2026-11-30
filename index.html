@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pour Eva 💖</title>
+<style>
+:root{--bg:#fff1f4;--card:#fff;--text:#3a1f2b;--muted:#8a5a6b;--a:#e63c6e;--a2:#ff8fab;--g1:#ffd1dc;--g2:#ffb3c6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1017;--card:#2a1822;--text:#ffe9ef;--muted:#d29ab0;--a:#ff5c8a;--g1:#3a1a29;--g2:#5a2038;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.65;overflow-x:hidden}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:4px;overflow-x:auto;padding:calc(8px + env(safe-area-inset-top,0px)) 10px 8px;background:var(--card);box-shadow:0 2px 14px rgba(230,60,110,.2)}
+nav a{color:var(--a);text-decoration:none;white-space:nowrap;padding:6px 12px;border-radius:99px;font-size:.9rem}
+nav a:hover{background:var(--g1)}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 20px 40px;background:linear-gradient(135deg,var(--g1),var(--g2),var(--g1));background-size:300% 300%;animation:bg 12s ease infinite;position:relative}
+@keyframes bg{50%{background-position:100% 100%}}
+.hero h1{font-size:clamp(2.2rem,9vw,4.5rem);color:var(--a);margin:10px 0}
+.big{font-size:4rem;animation:beat 1.2s infinite}
+@keyframes beat{15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.2)}}
+.scroll{margin-top:30px;animation:bounce 1.6s infinite;font-size:1.6rem}
+@keyframes bounce{50%{transform:translateY(12px)}}
+section{max-width:900px;margin:0 auto;padding:70px 18px 10px}
+h2{color:var(--a);font-size:1.8rem;text-align:center;margin:0 0 24px}
+.rv{opacity:0;transform:translateY(40px);transition:all .9s}.rv.in{opacity:1;transform:none}
+.card{background:var(--card);border-radius:22px;padding:24px;box-shadow:0 8px 30px rgba(230,60,110,.15);text-align:center}
+.cnt{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cnt div{background:var(--card);border-radius:16px;padding:16px 4px;text-align:center;box-shadow:0 6px 20px rgba(230,60,110,.15)}
+.cnt b{display:block;font-size:2rem;color:var(--a)}
+.line{border-left:3px solid var(--a2);margin-left:12px;padding-left:22px}
+.ev{position:relative;margin-bottom:26px}
+.ev::before{content:"";position:absolute;left:-31px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--a);box-shadow:0 0 0 5px var(--g1)}
+.ev b{display:block;color:var(--a);font-size:1.1rem}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.list div{background:var(--card);border-radius:16px;padding:14px 16px;box-shadow:0 4px 16px rgba(230,60,110,.12);transition:transform .3s}
+.list div:hover{transform:scale(1.04) rotate(-1deg)}
+.list i{color:var(--a);font-style:normal;font-weight:bold;margin-right:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+figure{margin:0;background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(230,60,110,.15);transition:transform .35s}
+figure:hover{transform:translateY(-6px) scale(1.03)}
+figure img,figure video{width:100%;aspect-ratio:1;object-fit:cover;display:block;cursor:zoom-in;background:var(--g1)}
+figcaption{padding:8px 10px;font-size:.85rem;color:var(--muted);text-align:center}
+.ph{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,var(--g1),var(--g1) 10px,var(--g2) 10px,var(--g2) 20px);color:var(--a);font-size:.9rem}
+button{background:var(--a);color:#fff;border:0;border-radius:14px;padding:13px 22px;font-size:1rem;font-family:inherit;cursor:pointer;margin-top:14px;transition:transform .2s}
+button:active{transform:scale(.93)}
+#mot{min-height:3.4em;font-size:1.2rem}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+.lb img{max-width:100%;max-height:90vh;border-radius:12px}
+.f{position:fixed;bottom:-40px;pointer-events:none;z-index:5;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-115vh) rotate(40deg);opacity:0}}
+.cur{display:inline-block;width:3px;background:var(--a);margin-left:3px;animation:bl 1s infinite}
+@keyframes bl{50%{opacity:0}}
+footer{text-align:center;color:var(--muted);padding:60px 20px 80px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><a href="#top">Accueil</a><a href="#temps">Notre temps</a><a href="#histoire">Histoire</a><a href="#nova">Nova</a><a href="#raisons">Raisons</a><a href="#photos">Photos</a><a href="#lettre">Lettre</a></nav>
+
+<div class="hero" id="top">
+  <div class="big">💖</div>
+  <h1><span id="titre"></span><span class="cur">&nbsp;</span></h1>
+  <p id="sous" style="max-width:480px;font-size:1.15rem"></p>
+  <div class="scroll">⌄</div>
+</div>
+
+<section id="temps"><h2 class="rv">Notre temps ensemble</h2>
+  <div class="cnt rv"><div><b id="cj">0</b>jours</div><div><b id="ch">0</b>heures</div><div><b id="cm">0</b>minutes</div><div><b id="cs">0</b>secondes</div></div>
+  <p class="rv" id="cdet" style="text-align:center;color:var(--muted)"></p>
+  <div class="card rv" id="rdv" style="display:none;margin-top:20px"><b id="rj" style="font-size:2.6rem;color:var(--a)"></b><p id="rt"></p></div>
+</section>
+
+<section id="histoire"><h2 class="rv">Notre histoire</h2><div class="line" id="hist"></div></section>
+
+<section id="nova"><h2 class="rv">Notre plus beau cadeau</h2><div class="card rv" id="novac"></div></section>
+
+<section id="raisons"><h2 class="rv">Pourquoi je t’aime</h2><div class="list" id="rais"></div></section>
+
+<section id="promesses"><h2 class="rv">Mes promesses</h2><div class="list" id="prom"></div></section>
+
+<section id="photos"><h2 class="rv">Nos photos</h2><div class="grid" id="gp"></div></section>
+
+<section id="mots"><h2 class="rv">Un petit mot pour toi</h2><div class="card rv"><div id="mot">Clique sur le bouton 👇</div><button id="btn">Un mot doux 💌</button></div></section>
+
+<section id="lettre"><h2 class="rv">Ma lettre pour toi</h2><div class="card rv" id="let" style="text-align:left"></div></section>
+
+<footer id="sig"></footer>
+<div class="lb" id="lb"><img id="lbi" alt=""></div>
+
+<script>
+// ============ À PERSONNALISER ============
+var C={
+ prenom:"Eva", signature:"Ton chéri",
+ debut:"2026-09-01T00:00:00", prochainRdv:"", rdvTxt:"jours avant qu’on se retrouve",
+ sous:"Un coin du web rien qu’à nous deux, pour tout ce qu’on a vécu et tout ce qui nous attend.",
+ histoire:[
+  ["Notre rencontre","Au Gabon, à Victor Hugo. Un simple regard qui allait tout changer, sans qu’on le sache encore."],
+  ["Les années passent","La vie nous a séparés, chacun sur son chemin, mais jamais vraiment éloignés dans nos cœurs."],
+  ["Sept ans sans se voir","Sept longues années sans se croiser. Sept ans à se chercher dans les souvenirs."],
+  ["Les retrouvailles","À Rennes, de nuit. Un regard, un sourire, et sept ans se sont envolés comme s’ils n’avaient jamais existé."],
+  ["Septembre 2026","On se met ensemble, pour de bon cette fois, avec la certitude que c’était écrit."],
+  ["Nova","Notre fille, notre étoile, le plus beau chapitre de notre histoire."],
+  ["La distance","Les kilomètres nous séparent, mais chaque appel, chaque message nous rapproche un peu plus."],
+  ["Demain","Un futur ensemble, sous le même toit, avec Nova. J’y crois plus que tout."]
+ ],
+ novaTitre:"Nova", novaTexte:"Notre fille. Elle illumine nos vies comme une étoile qui s’allume. Elle a un peu de toi, un peu de moi, et beaucoup de magie. Tout ce que je fais, je le fais aussi pour elle et pour toi.",
+ raisons:["Ton sourire qui illumine tout.","Ta force, même dans les moments difficiles.","Ta façon d’être maman pour Nova.","Ton rire contagieux.","Ta douceur.","Ton courage.","La façon dont tu me regardes.","Ta patience avec moi.","Tes petites manies qui me font fondre.","Ta voix, que je pourrais écouter des heures.","Ta loyauté.","Ta façon de m’avoir attendu.","Ton intelligence.","Tes câlins, qui me manquent tant.","Ta beauté, dedans comme dehors.","Ta façon de croire en nous.","Ton humour.","Ta générosité.","Ta présence, même à distance.","Tout simplement parce que c’est toi."],
+ promesses:["Te dire « je t’aime » tous les jours.","Toujours t’écouter.","Prendre soin de toi et de Nova.","Ne plus jamais te laisser partir.","Réduire la distance, un jour à la fois.","Te surprendre encore et encore.","Rester honnête, toujours.","Construire notre avenir ensemble."],
+ photoExt:"jpg",
+ lettre:["Eva,","Je ne sais pas par où commencer. Peut-être par là où tout a commencé : au Gabon, à Victor Hugo, quand je ne savais pas encore que tu deviendrais tout pour moi.","Sept ans plus tard, à Rennes, en pleine nuit, je t’ai retrouvée. Et j’ai compris que le temps n’avait rien effacé.","Aujourd’hui, on est séparés par des kilomètres, mais je ne me suis jamais senti aussi proche de toi. On a Nova, on a notre histoire, et on a tout le temps devant nous.","Merci d’être toi. Je t’aime."],
+ mots:["Tu es la première personne à qui je pense le matin. 💕","La distance n’est qu’un chiffre, toi et moi c’est tout le reste. ✨","Après sept ans, plus rien ne pourra nous séparer. 💖","Merci d’être la maman que tu es pour Nova. 🥹","J’ai hâte de ne plus avoir besoin d’écran pour te voir. 😘","Je t’aime plus que les mots ne peuvent le dire. ❤️","Chaque jour sans toi est un jour de plus avant de te retrouver. 🌙"]
+};
+// légendes des 20 photos (change-les !)
+var LP=[];for(var i=1;i<=20;i++){LP.push("Photo "+i)}
+// =========================================
+var $=function(i){return document.getElementById(i)};
+document.title="Pour "+C.prenom+" 💖";$("sous").textContent=C.sous;$("sig").textContent="Avec tout mon amour, "+C.signature+" 💌";
+// titre tapé
+var T="Pour "+C.prenom,ti=0;(function t(){$("titre").textContent=T.slice(0,ti++);if(ti<=T.length)setTimeout(t,130)})();
+// histoire, raisons, promesses, nova, lettre
+$("hist").innerHTML=C.histoire.map(function(e){return '<div class="ev rv"><b>'+e[0]+'</b>'+e[1]+'</div>'}).join("");
+$("rais").innerHTML=C.raisons.map(function(r,i){return '<div class="rv"><i>'+(i+1)+'.</i>'+r+'</div>'}).join("");
+$("prom").innerHTML=C.promesses.map(function(r){return '<div class="rv">💍 '+r+'</div>'}).join("");
+$("novac").innerHTML='<div class="big">⭐</div><b style="color:var(--a);font-size:1.6rem">'+C.novaTitre+'</b><p>'+C.novaTexte+'</p>';
+$("let").innerHTML=C.lettre.map(function(p){return '<p>'+p+'</p>'}).join("")+'<p style="text-align:right;color:var(--a)">'+C.signature+' 💕</p>';
+// galeries
+function ph(label,icon){return '<div class="ph"><span style="font-size:2rem">'+icon+'</span>'+label+'</div>'}
+LP.forEach(function(l,i){var f=document.createElement("figure");f.className="rv";
+ var im=new Image();im.loading="lazy";im.alt=l;im.src="photos/photo"+(i+1)+"."+C.photoExt;
+ im.onclick=function(){$("lbi").src=im.src;$("lb").style.display="flex"};
+ im.onerror=function(){im.replaceWith(Object.assign(document.createElement("div"),{className:"ph",innerHTML:'<span style="font-size:2rem">📷</span>bientôt…'}))};
+ f.appendChild(im);f.insertAdjacentHTML("beforeend","<figcaption>"+l+"</figcaption>");$("gp").appendChild(f)});
+$("lb").onclick=function(){$("lb").style.display="none"};
+// compteur en direct
+var d0=new Date(C.debut);
+function tick(){var n=new Date(),s=Math.max(0,Math.floor((n-d0)/1000));
+ $("cj").textContent=Math.floor(s/86400);$("ch").textContent=Math.floor(s/3600)%24;$("cm").textContent=Math.floor(s/60)%60;$("cs").textContent=s%60;
+ var m=(n.getFullYear()-d0.getFullYear())*12+n.getMonth()-d0.getMonth();if(n.getDate()<d0.getDate())m--;
+ $("cdet").textContent=m>0?"déjà "+m+" mois d’amour, et sept ans d’attente avant 💞":"et sept ans d’attente avant 💞"}
+tick();setInterval(tick,1000);
+if(C.prochainRdv){var r=Math.ceil((new Date(C.prochainRdv+"T00:00:00")-new Date())/864e5);if(r>0){$("rdv").style.display="block";$("rj").textContent=r;$("rt").textContent=C.rdvTxt}}
+// animations : apparition au scroll
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+// cœurs flottants
+function heart(){var e=document.createElement("div");e.className="f";e.textContent=["💖","💕","💗","❤️","✨"][Math.floor(Math.random()*5)];
+ e.style.left=Math.random()*96+"vw";e.style.fontSize=(14+Math.random()*22)+"px";e.style.animationDuration=(4+Math.random()*5)+"s";document.body.appendChild(e);setTimeout(function(){e.remove()},9500)}
+setInterval(heart,900);
+// mots doux
+var last=-1;$("btn").onclick=function(){var i;do{i=Math.floor(Math.random()*C.mots.length)}while(i===last);last=i;$("mot").textContent=C.mots[i];for(var k=0;k<14;k++)setTimeout(heart,k*70)};
+</script>
+</body>
+</html>
